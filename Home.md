@@ -1,5 +1,5 @@
 ﻿<!DOCTYPE html>
-        <html lang=es >
+        <html>
 <meta name="keywords" "content"=tipos de hackers />
 <head>
 <title> Tipos de Hacker </title>
@@ -9,7 +9,8 @@
 <br />
 
        <body bgcolor="black" >
-             <img src="12.jpg" heigth=500"px" width="1030px" >
+            
+ <img src="12.jpg" heigth=500"px" width="1030px" >
         
 <h1><b><big><font color="gray">TIPOS DE HACKERS </font></big> </b></h1>
 <br />
